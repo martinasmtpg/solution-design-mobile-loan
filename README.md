@@ -10,8 +10,8 @@ The document outlines the proposed system solution, translating business require
 
 | Document | Description |
 |---|---|
-| Solution Design (DOCX) | Main solution design document |
-| Solution Design (PDF) | Read-only document for convenient review |
+| Solution Design (DOCX) | [Main solution design document](https://github.com/martinasmtpg/solution-design-mobile-loan/blob/main/Test%20Assesstment%20-%20Solution%20Analyst%20-%20Martina.docx) |
+| Solution Design (PDF) | [Read-only document for convenient review](https://github.com/martinasmtpg/solution-design-mobile-loan/blob/main/Test%20Assesstment%20-%20Solution%20Analyst%20-%20Martina.pdf) |
 
 ## Document Scope
 
